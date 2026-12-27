@@ -1,0 +1,50 @@
+---
+import "../styles/global.css";
+import Navbar from "../components/institucional/Navbar.astro";
+import Footer from "../components/institucional/Footer.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  activeNav: "inicio" | "servicios" | "nosotros" | "soporte";
+  canonicalPath?: string;
+}
+
+const {
+  title,
+  description,
+  activeNav,
+  canonicalPath = "/Rediseno-components/institucional",
+} = Astro.props;
+
+---
+
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="icon" type="image/png" href="/favicon-bu.png" />
+
+  </head>
+
+  <body class="min-h-dvh flex flex-col bg-[#f5f9f9] font-brand text-brand-ink selection:bg-brand-surface selection:text-brand-primary antialiased">
+    <!-- Skip link accesible -->
+    <a
+      href="#contenido-principal"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-xl focus:bg-brand-primary focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+    >
+      Ir al contenido principal
+    </a>
+
+    <Navbar activeNav={activeNav} />
+
+    <!-- Contenido principal -->
+    <main id="contenido-principal" class="flex-1">
+      <slot />
+    </main>
+
+    <Footer />
+  </body>
+</html>
