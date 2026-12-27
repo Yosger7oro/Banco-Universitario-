@@ -1,0 +1,97 @@
+<!-- Hero institucional (degradado oscuro #0b3538 → #085f63 + silueta inclinada derecha + doble CTA) -->
+<section
+  class="relative overflow-hidden text-white"
+  style="background: linear-gradient(113deg, #0b3538 0%, #085f63 100%);"
+>
+  <!-- Fotografía derecha con máscara inclinada (full-bleed a la derecha en desktop) -->
+  <div
+    class="hidden lg:block pointer-events-none absolute inset-y-0 right-0 w-[49%] xl:w-[50%]"
+    style="filter: drop-shadow(-10px 10px 24px rgba(2, 24, 26, 0.45));"
+  >
+    <div
+      class="h-full w-full overflow-hidden"
+      style="mask-image: url('/figma-assets/eba1f.svg'); -webkit-mask-image: url('/figma-assets/eba1f.svg'); mask-size: 108% 104%; -webkit-mask-size: 108% 104%; mask-position: left center; -webkit-mask-position: left center; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat;"
+    >
+      <img
+        src="/figma-assets/a8a13.png"
+        alt="Estudiante universitaria utilizando Banco Universitario"
+        class="h-full w-full object-cover object-top"
+      />
+    </div>
+  </div>
+
+  <div class="relative z-10 mx-auto max-w-[1360px] px-5 sm:px-10 lg:px-14 pt-12 pb-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center lg:min-h-[680px]">
+    <!-- Izquierda: Tipografía expresiva sobre degradado oscuro -->
+    <div class="lg:col-span-6 flex flex-col gap-6">
+      <h1 class="font-semibold tracking-[-0.04em] leading-[1.02]">
+        <span class="block text-white text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.08]">Tu futuro</span>
+        <span class="block text-white text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.02]">comienza con</span>
+        <span class="block text-[#49beb7] text-[clamp(3.6rem,7.8vw,6.8rem)] leading-[0.94] mt-1">buenas</span>
+        <span class="block text-[#49beb7] text-[clamp(2.9rem,5.8vw,5.1rem)] leading-[1.02]">decisiones.</span>
+      </h1>
+
+      <p class="text-[15.5px] sm:text-[17px] text-[#cfe8e6] leading-[1.75] max-w-[52ch]">
+        Una forma más clara de acercarte a tus finanzas. Acompañamos a estudiantes con servicios financieros a través de nuestras sucursales, cajeros electrónicos y banca en línea.
+      </p>
+
+      <!-- Doble CTA claro -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+        <a
+          href="/Rediseno-components/register"
+          class="group inline-flex items-center justify-center gap-2 rounded-[12px] bg-[#49beb7] px-6 py-3.5 text-[15px] font-bold text-[#08383b] shadow-[0_12px_28px_-10px_rgba(73,190,183,0.55)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#5cd0c9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-secondary"
+        >
+          <span>Crea tu cuenta</span>
+          <svg aria-hidden="true" class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+
+        <a
+          href="/Rediseno-components/institucional/servicios"
+          class="inline-flex items-center justify-center gap-2 rounded-[12px] bg-white/10 px-6 py-3.5 text-[15px] font-bold text-white border border-white/25 backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/18 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-secondary"
+        >
+          <span>Conoce nuestros servicios</span>
+        </a>
+      </div>
+
+      <!-- Franja de confianza -->
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 pt-4 text-[13px] font-medium text-[#b5dad8]">
+        <span class="inline-flex items-center gap-2">
+          <svg aria-hidden="true" class="h-4 w-4 text-[#49beb7] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 6 9 17l-5-5" />
+          </svg>
+          Una experiencia clara
+        </span>
+        <span class="inline-flex items-center gap-2">
+          <svg aria-hidden="true" class="h-4 w-4 text-[#49beb7] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+          Pensada para estudiantes
+        </span>
+        <span class="inline-flex items-center gap-2">
+          <svg aria-hidden="true" class="h-4 w-4 text-[#49beb7] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <polyline points="12 6 12 12 16 14" />
+          </svg>
+          5 años de trayectoria
+        </span>
+      </div>
+    </div>
+
+    <!-- Versión móvil/tableta de la foto con la misma silueta inclinada -->
+    <div class="lg:hidden relative flex justify-center">
+      <div
+        class="w-full max-w-[480px] aspect-[4/4.2] overflow-hidden"
+        style="mask-image: url('/figma-assets/eba1f.svg'); -webkit-mask-image: url('/figma-assets/eba1f.svg'); mask-size: 100% 100%; -webkit-mask-size: 100% 100%; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; filter: drop-shadow(-6px 8px 18px rgba(2, 24, 26, 0.4));"
+      >
+        <img
+          src="/figma-assets/a8a13.png"
+          alt="Estudiante universitaria utilizando Banco Universitario"
+          class="h-full w-full object-cover object-top"
+        />
+      </div>
+    </div>
+  </div>
+</section>
