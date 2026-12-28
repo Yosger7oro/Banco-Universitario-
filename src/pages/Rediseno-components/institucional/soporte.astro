@@ -1,0 +1,92 @@
+---
+import InstitucionalLayout from "../../../layouts/InstitucionalLayout.astro";
+---
+
+<InstitucionalLayout
+  title="Soporte y Atención al Estudiante — Banco Universitario"
+  description="Comunícate con el equipo de soporte de Banco Universitario. Teléfonos, correo institucional, sede principal y accesos rápidos de ayuda."
+  activeNav="soporte"
+  canonicalPath="/Rediseno-components/institucional/soporte"
+>
+  <section class="bg-[#eaf7f2] border-b border-brand-border/80">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8 py-14 sm:py-18 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-xs font-semibold text-brand-muted mb-4">
+          <a href="/Rediseno-components/institucional" class="hover:text-brand-primary transition-colors">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-brand-primary">Soporte</span>
+        </nav>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-bold tracking-[-0.03em] leading-[1.08] text-[#0b3538]">
+          Atención en línea
+        </h1>
+        <p class="text-base text-[#567482] mt-3 leading-relaxed">
+          Estamos disponibles para acompañarte con tu cuenta universitaria, accesos a banca en línea o consultas sobre transferencias.
+        </p>
+      </div>
+
+      <a
+        href="mailto:info@bancouniversitario.com.ve"
+        class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-primary px-6 py-3.5 text-sm font-bold text-white shadow-[0_12px_26px_-10px_rgba(8,95,99,0.6)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#064c50] self-start lg:self-auto"
+      >
+        <span>Comunícate con soporte</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-5 sm:px-8 py-16 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+    <!-- Canales oficiales limpios sin cajas de íconos repetitivos -->
+    <dl class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <div class="rounded-3xl bg-white border border-brand-border p-7 shadow-[0_14px_34px_-22px_rgba(8,95,99,0.18)] flex flex-col gap-1.5">
+        <dt class="text-xs font-bold uppercase tracking-[0.08em] text-brand-primary">Atención telefónica</dt>
+        <dd class="text-lg font-bold text-[#0b3538] tabular-nums mt-1">+58 212-555-5555</dd>
+        <dd class="text-xs text-brand-muted tabular-nums">Fax: +58 212-555-5556</dd>
+      </div>
+
+      <div class="rounded-3xl bg-white border border-brand-border p-7 shadow-[0_14px_34px_-22px_rgba(8,95,99,0.18)] flex flex-col gap-1.5">
+        <dt class="text-xs font-bold uppercase tracking-[0.08em] text-brand-primary">Correo institucional</dt>
+        <dd class="mt-1">
+          <a href="mailto:info@bancouniversitario.com.ve" class="text-sm font-bold text-[#0b3538] hover:text-brand-primary hover:underline break-all">
+            info@bancouniversitario.com.ve
+          </a>
+        </dd>
+        <dd class="text-xs text-brand-muted">Respuesta en horario bancario</dd>
+      </div>
+
+      <div class="rounded-3xl bg-white border border-brand-border p-7 shadow-[0_14px_34px_-22px_rgba(8,95,99,0.18)] flex flex-col gap-1.5">
+        <dt class="text-xs font-bold uppercase tracking-[0.08em] text-brand-primary">Sede principal</dt>
+        <dd class="text-sm font-medium text-[#0b3538] leading-relaxed mt-1">
+          Av. Universidad, Edificio Banco Universitario, piso 12, Caracas, Venezuela.
+        </dd>
+      </div>
+
+      <div class="rounded-3xl bg-white border border-brand-border p-7 shadow-[0_14px_34px_-22px_rgba(8,95,99,0.18)] flex flex-col gap-1.5">
+        <dt class="text-xs font-bold uppercase tracking-[0.08em] text-brand-primary">Redes sociales</dt>
+        <dd class="text-base font-bold text-[#0b3538] mt-1">@bancouniversitariove</dd>
+        <dd class="text-xs text-brand-muted">Facebook · Instagram · Twitter</dd>
+      </div>
+    </dl>
+
+    <!-- Bloque de acción principal de soporte -->
+    <aside class="lg:col-span-5 rounded-3xl bg-[#0b3538] text-white p-8 sm:p-9 shadow-[0_20px_48px_-20px_rgba(7,35,37,0.55)] flex flex-col gap-5">
+      <h2 class="text-xl font-bold text-white">¿Necesitas ayuda directa?</h2>
+      <p class="text-sm text-[#cde7e5] leading-relaxed">
+        Escríbenos directamente a nuestro canal de atención estudiantil o recupera el acceso a tu banca en línea al instante.
+      </p>
+      <div class="flex flex-col gap-3 pt-1">
+        <a
+          href="mailto:info@bancouniversitario.com.ve?subject=Soporte%20Banco%20Universitario"
+          class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#49beb7] px-5 py-3.5 text-sm font-bold text-[#08383b] transition-colors hover:bg-[#5cd0c9]"
+        >
+          <span>Comunícate con soporte</span>
+        </a>
+        <a
+          href="/Rediseno-components/recuperar-solicitud"
+          class="inline-flex items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-3 text-sm font-semibold text-white border border-white/15 transition-colors hover:bg-white/15"
+        >
+          <span>Recuperar mi contraseña</span>
+        </a>
+      </div>
+    </aside>
+  </section>
+</InstitucionalLayout>
